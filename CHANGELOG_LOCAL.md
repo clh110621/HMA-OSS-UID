@@ -1,5 +1,9 @@
 # 增强更新记录
 
+## HMA-OSS-oss-179-UID-5.0
+
+同步上游正式版 `oss-179`（`dc74590144d66f1bee5ba57a274c7b6d5b396bc9`）：ContentProviderHook 重写、Android 12 竞态/崩溃修复、日志选项重构、权限检测修复、新增 Hook、vold 应用数据隔离修复、getArchivedPackage 搜索路径、依赖更新与 Crowdin 翻译；行为变化：隐藏 Play 商店应用需用「额外不可见应用」区，ADB 广播检测不再覆盖。保留 UID 5.0 全部功能（每应用 UID 过滤、分组排序、配置迁移）；安装器同步 oss-179 的 KernelSU UAPI 与 Zygisk 检测改进。versionCode 7304682。
+
 ## HMA-OSS-future-cffe9e36-UID-5.0
 
 基于 HMA-OSS 官方 `future` 分支最新提交 `cffe9e3691fd03f85158a86ba209b59a1dd4d004` 构建。
